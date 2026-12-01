@@ -1,14 +1,20 @@
 # Correos para aliados de AprendeLocal
 
-Diciembre de 2026. Solo organizaciones con un correo concreto, publicado en un documento oficial. Ordenadas por prioridad. Cada correo está listo para copiar y pegar; solo hay que completar lo que va entre corchetes.
+Diciembre de 2026. Solo organizaciones no gubernamentales con un correo concreto, publicado en un documento oficial. Ordenadas por prioridad. Cada correo está listo para copiar y pegar; solo hay que completar lo que va entre corchetes.
 
-| # | Organización | Para | Qué pedimos |
-|---|---|---|---|
-| 1 | PAR Explora La Araucanía | explora.araucania@uc.cl | Entrar como institución asociada y que usen las rutas con sus escuelas |
-| 2 | Ministerio del Medio Ambiente, SNCAE | bvonigel@mma.gob.cl, copia a csakorn@mma.gob.cl | Reconocer las rutas como herramienta para escuelas en certificación ambiental |
-| 3 | Municipalidad de Curarrehue | oficinadepartes@curarrehue.cl | Carta de apoyo para postular a fondos |
-| 4 | HundrED | research@hundred.org | Orientación para postular a la colección 2028 |
-| 5 | GBIF Chile | lamaya@mma.gob.cl | Alianza de datos y carta de apoyo |
+| # | Organización | Para | Qué pedimos | Idioma |
+|---|---|---|---|---|
+| 1 | PAR Explora La Araucanía (Centro UC de Desarrollo Local) | explora.araucania@uc.cl | Entrar como institución asociada y que usen las rutas con sus escuelas | Español |
+| 2 | HundrED | research@hundred.org | Orientación para postular a la colección 2028 (cierra el 1 de mayo de 2027) | Inglés |
+| 3 | The Earth Prize | info@theearthprize.org | Difundir AprendeLocal como recurso para equipos chilenos y postular a sus microfondos para docentes | Inglés |
+| 4 | iNaturalist | help@inaturalist.org | Confirmar el uso educativo de su API y conectar con su red de educadores | Inglés |
+| 5 | MIT Solve | help@solve.mit.edu | Orientación para postular al Global Learning Challenge del próximo ciclo | Inglés |
+| 6 | Socialab | contacto@socialab.com | Información sobre AntofaEmprende 2027 y otros desafíos de educación y medio ambiente | Español |
+| 7 | OEI (Organización de Estados Iberoamericanos) | innovacion-ods@oei.int | Saber si habrá una V edición del Premio Innovación y ODS y cómo participar con escuelas aliadas | Español |
+
+Sobre los correos 6 y 7:
+- **Socialab:** la dirección viene de una publicación antigua. Si rebota, usar el formulario de chile.socialab.com.
+- **OEI:** no es un ministerio, sino un organismo internacional de cooperación educativa, y su correo viene de las bases de octubre de 2025. Si prefieren no incluir organismos intergubernamentales, sáquenlo de la lista.
 
 Recomendaciones para todos:
 - Enviar con copia a aprendelocal@gmail.com, para que las respuestas queden en un solo lugar.
@@ -39,54 +45,7 @@ Recomendaciones para todos:
 
 ---
 
-## 2. Ministerio del Medio Ambiente, SNCAE
-
-**Para:** bvonigel@mma.gob.cl (encargada nacional del SNCAE)
-**Copia:** csakorn@mma.gob.cl (jefe de la División de Educación Ambiental)
-**Ojo:** los datos son de documentos de 2023 y 2024. Si rebota, escribir por educacion.mma.gob.cl.
-
-**Asunto:** Rutas de proyectos ambientales para escuelas en certificación SNCAE
-
-> Estimada Bárbara:
->
-> Le escribo de parte de AprendeLocal, una plataforma web que ayuda a docentes a convertir el río, el bosque o el cerro junto a su escuela en un proyecto de ciencias. El docente elige un problema ambiental del lugar, como la contaminación de un estero, la escasez de agua, los microbasurales o la pérdida de bosque nativo, y la plataforma arma una ruta de aprendizaje basado en proyectos alineada al currículum: objetivos de aprendizaje, indicadores de evaluación, técnicas de terreno y una propuesta final para la comunidad.
->
-> Muchas escuelas que buscan la certificación ambiental necesitan proyectos que conecten el currículum con su entorno, y eso es justamente lo que arma AprendeLocal. Nos gustaría conversar si las rutas pueden servir como herramienta reconocida dentro del plan de certificación, y si sería posible difundirlas entre los establecimientos que participan del sistema.
->
-> ¿Tendría 30 minutos para una videollamada en las próximas semanas? Puede ver cómo funciona en www.aprendelocal.com/congreso.
->
-> Muchas gracias por su tiempo.
->
-> [Nombre y apellido]
-> [Cargo] · AprendeLocal
-> [Teléfono] · aprendelocal@gmail.com · www.aprendelocal.com
-
----
-
-## 3. Municipalidad de Curarrehue
-
-**Para:** oficinadepartes@curarrehue.cl (oficina de partes, publicada en sus bases de 2026)
-**Contexto:** desde 2026 las escuelas de la comuna dependen del SLEP Cautín Sur, no del municipio. Por eso al municipio solo le pedimos una carta de apoyo.
-
-**Asunto:** Solicitud de carta de apoyo para proyecto educativo en escuelas de Curarrehue
-
-> Estimado/a Alcalde/sa y equipo municipal:
->
-> Les escribo de parte de AprendeLocal, una plataforma web que ayuda a docentes a convertir el entorno de su escuela en un proyecto de ciencias alineado al currículum. Curarrehue es uno de los lugares con los que construimos las rutas: sus ríos, su bosque y su identidad mapuche son parte de los proyectos que proponemos a las escuelas.
->
-> Queremos llevar AprendeLocal a escuelas rurales de la comuna durante 2027, en coordinación con el Servicio Local de Educación Pública Cautín Sur. Para postular a fondos que financien ese trabajo, les solicitamos una carta de apoyo del municipio al proyecto. Podemos enviarles un borrador para facilitar el trámite.
->
-> Quedamos atentos y con disposición para reunirnos cuando les acomode.
->
-> Saludos cordiales,
->
-> [Nombre y apellido]
-> [Cargo] · AprendeLocal
-> [Teléfono] · aprendelocal@gmail.com · www.aprendelocal.com
-
----
-
-## 4. HundrED
+## 2. HundrED
 
 **Para:** research@hundred.org (canal oficial para dudas de postulación)
 **Contexto:** la colección 2028 cierra el 1 de mayo de 2027 y pide al menos un año de uso y más de 1.000 estudiantes alcanzados. Conviene preguntar antes de postular.
@@ -107,20 +66,103 @@ Recomendaciones para todos:
 
 ---
 
-## 5. GBIF Chile
+## 3. The Earth Prize
 
-**Para:** lamaya@mma.gob.cl (administradora del nodo según una presentación de 2018)
-**Ojo:** es el dato más antiguo de la lista y puede rebotar. Si pasa, escribir vía gbifchile.mma.gob.cl.
+**Para:** info@theearthprize.org
+**Contexto:** es un concurso ambiental para estudiantes de 13 a 19 años, con docentes como guías. La inscripción 2027 cierra el 10 de enero de 2027 y los proyectos el 31 de enero. Además tiene un Educator Hub con microfondos para docentes; en 2026 la postulación cerró el 10 de julio.
 
-**Asunto:** Uso educativo de datos de biodiversidad de GBIF en escuelas
+**Subject:** Helping Chilean teams find their Earth Prize project
 
-> Estimada Leisy:
+> Dear Earth Prize team,
 >
-> Le escribo de parte de AprendeLocal, una plataforma web para docentes que arma proyectos de ciencias con problemas del entorno de cada escuela, alineados al currículum. Una parte central es mostrar a los estudiantes las especies registradas cerca de su escuela, con datos de GBIF e iNaturalist, e invitarlos a sumar sus propios registros.
+> I'm writing on behalf of AprendeLocal, a web platform that helps teachers turn the river, forest or hillside next to their school into a curriculum-aligned environmental science project. Students start from a real local problem, such as a polluted stream, drought or native forest loss, collect field data and finish with a proposal for their community. It is built for public and rural schools in Chile and Brazil.
 >
-> Nos gustaría formalizar una alianza de datos con el nodo GBIF Chile, recibir una carta de apoyo y, si les parece, postular juntos a un fondo de capacitación de GBIF, que solo pueden presentar los nodos nacionales.
+> We see a natural fit with The Earth Prize: our routes help students find and investigate the local environmental problem that could become their project. We would like to ask whether you would be open to sharing AprendeLocal with teachers in Chile and Latin America as a resource for their teams, and how teachers using our platform can best apply to the Educator Hub microgrants next year.
 >
-> ¿Podríamos conversar 30 minutos en las próximas semanas? Puede ver la plataforma en www.aprendelocal.com/congreso.
+> Thank you very much.
+>
+> [Name]
+> [Role] · AprendeLocal
+> aprendelocal@gmail.com · www.aprendelocal.com
+
+---
+
+## 4. iNaturalist
+
+**Para:** help@inaturalist.org (el canal oficial según su centro de ayuda; también aceptan tickets en help.inaturalist.org)
+**Por qué:** AprendeLocal muestra en sus rutas las especies registradas cerca de cada escuela y anima a los estudiantes a subir observaciones. Conviene formalizar la relación antes de crecer.
+
+**Subject:** Educational platform using iNaturalist in Chilean and Brazilian schools
+
+> Dear iNaturalist team,
+>
+> I'm writing on behalf of AprendeLocal, a web platform for teachers in public and rural schools in Chile and Brazil. Our project-based science routes show students the species observed near their school through iNaturalist and GBIF data, and invite them to add their own observations during fieldwork.
+>
+> We would like to ask two things. First, we want to make sure our use of the iNaturalist API follows your guidelines for attribution and request limits as we grow, and we would welcome any recommendations. Second, we would love to connect with your educator community and with curators in Chile and Brazil, so that classroom observations are useful to the network.
+>
+> Thank you for building such a valuable tool for schools.
+>
+> [Name]
+> [Role] · AprendeLocal
+> aprendelocal@gmail.com · www.aprendelocal.com
+
+---
+
+## 5. MIT Solve
+
+**Para:** help@solve.mit.edu (el correo de consultas de sus páginas 2027; responden en 3 a 5 días hábiles)
+**Contexto:** el ciclo 2027 cerró a comienzos de noviembre de 2026. El próximo probablemente abra entre septiembre y noviembre de 2027. Aceptan equipos en etapa piloto, con o sin fines de lucro, y cada seleccionado recibe al menos 10.000 USD.
+
+**Subject:** Preparing an application to the Global Learning Challenge
+
+> Dear Solve team,
+>
+> I'm writing on behalf of AprendeLocal, a web platform that helps teachers in public and rural schools turn local environmental problems into curriculum-aligned STEM projects, with fieldwork and citizen science. We currently operate in Chile and Brazil.
+>
+> We missed the 2027 Global Challenges deadline and would like to prepare a strong application for the next Global Learning Challenge. Could you tell us when the next cycle is expected to open, and whether there are information sessions or resources for early-stage teams from Latin America? We would also appreciate any guidance on what makes a pilot-stage solution competitive.
+>
+> Thank you very much.
+>
+> [Name]
+> [Role] · AprendeLocal
+> aprendelocal@gmail.com · www.aprendelocal.com
+
+---
+
+## 6. Socialab
+
+**Para:** contacto@socialab.com
+**Ojo:** la dirección viene de una publicación antigua. Si rebota, usar el formulario de chile.socialab.com.
+**Contexto:** Socialab ejecuta AntofaEmprende, que en 2026 se enfocó en educación y medio ambiente, tuvo una categoría para etapas tempranas y cerró en mayo.
+
+**Asunto:** Información sobre AntofaEmprende 2027 y desafíos de educación
+
+> Estimado equipo de Socialab:
+>
+> Les escribo de parte de AprendeLocal, una plataforma web que ayuda a docentes de escuelas públicas y rurales a convertir problemas ambientales de su entorno en proyectos de ciencias alineados al currículum, con trabajo en terreno y ciencia ciudadana. Funciona en Chile y Brasil.
+>
+> Vimos que AntofaEmprende 2026 se enfocó en educación y medio ambiente, y nos gustaría postular en 2027. ¿Podrían contarnos cuándo se espera la próxima convocatoria, y si hay otros desafíos de Socialab en educación o sostenibilidad donde AprendeLocal pueda participar?
+>
+> Muchas gracias.
+>
+> [Nombre y apellido]
+> [Cargo] · AprendeLocal
+> [Teléfono] · aprendelocal@gmail.com · www.aprendelocal.com
+
+---
+
+## 7. OEI, Premio Innovación y ODS en los centros educativos
+
+**Para:** innovacion-ods@oei.int (correo de consultas en las bases de la IV edición, octubre de 2025)
+**Contexto:** la IV edición cerró el 31 de enero de 2026, con un primer premio de 10.000 euros. Postulan los centros educativos, no las plataformas, así que el camino es que una escuela aliada presente su proyecto hecho con AprendeLocal.
+
+**Asunto:** Consulta sobre la V edición del Premio Innovación y ODS
+
+> Estimado equipo de la OEI:
+>
+> Les escribo de parte de AprendeLocal, una plataforma web que ayuda a docentes de escuelas públicas y rurales de Chile y Brasil a convertir problemas ambientales de su entorno en proyectos de ciencias alineados al currículum y a los Objetivos de Desarrollo Sostenible.
+>
+> Quisiéramos saber si habrá una V edición del Premio Iberoamericano de Innovación y ODS en los centros educativos, y en qué fechas. Trabajamos con escuelas que desarrollan proyectos con nuestra plataforma y nos gustaría apoyarlas en su postulación. También agradeceríamos el contacto de la oficina de la OEI en Chile.
 >
 > Muchas gracias.
 >
@@ -133,7 +175,9 @@ Recomendaciones para todos:
 ## Fuentes de los correos
 
 - [Explora La Araucanía: llamado 2025](https://explora.cl/araucania/wp-content/uploads/sites/15/2025/04/Llamado-laboral-asesores-DESAFIO.pdf) y [Centro UC de Desarrollo Local se adjudica PAR Explora Araucanía](https://www.uc.cl/noticias/centro-uc-de-desarrollo-local-del-campus-villarrica-se-adjudica-par-explora-araucania/)
-- [DIPRES: ficha del programa SNCAE](https://www.dipres.gob.cl/597/articles-321862_doc_pdf1.pdf)
-- [Municipalidad de Curarrehue: bases 2026](https://curarrehue.cl/on/wp-content/uploads/2026/04/bases-incentivo-educacion-superior-2026.pdf) y [PADEM 2025 (traspaso al SLEP Cautín Sur)](https://curarrehue.cl/on/wp-content/uploads/2024/12/padem-2025.pdf)
 - [HundrED Global Collection 2028](https://hundred.org/en/collections/hundred-global-collection-2028)
-- [Nodo GBIF Chile: presentación 2018](https://2022.gbif.es/wp-content/uploads/2018/05/2.-Presentacion-del-Nodo-GBIF-Chile.pdf)
+- [The Earth Prize: guía del portal de postulación 2026](https://www.theearthprize.org/files/[The%20Earth%20Prize%202026]%20Submission%20Form%20Portal_20260126.pdf) y [The Earth Prize 2027](https://www.theearthprize.org/2027)
+- [iNaturalist: cómo contactar a iNaturalist](https://help.inaturalist.org/support/solutions/articles/151000169912-how-do-i-contact-inaturalist-)
+- [MIT Solve: 2027 Global Learning Challenge](https://solve.mit.edu/challenges/2027-global-learning-challenge)
+- [Socialab (contacto en revista UDD)](https://revistas.udd.cl/index.php/BDI/article/download/157/131/254)
+- [OEI: bases de la IV edición del Premio Innovación y ODS](https://oei.int/wp-content/uploads/2025/10/bases-convocatoria-iv-premio-innovacion-y-ods-es.pdf)
